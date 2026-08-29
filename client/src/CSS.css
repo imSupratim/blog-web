@@ -1,0 +1,82 @@
+/* General reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header styling */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #222;
+  color: #fff;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #fff;
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ddd;
+  transition: color 0.3s ease;
+}
+
+header nav a:hover {
+  color: #fff;
+}
+
+/* Post container */
+.post {
+  display: flex;
+  align-items: flex-start;
+  background: #fff;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 900px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Image styling */
+.post .image {
+  flex: 1;
+  margin-right: 20px;
+}
+
+.post .image img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Text styling */
+.post .texts {
+  flex: 2;
+}
+
+.post .texts h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.post .texts p {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #555;
+}
